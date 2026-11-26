@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daftar Kandidat Karyawan</title>
+  <style>
+    :root{--bg:#f7f8fb;--card:#fff;--muted:#6b7280;--accent:#2563eb;--danger:#dc2626;--border:#e6e9ef;--radius:8px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial;color-scheme:light}
+    html,body{min-height:100%;margin:0;background:var(--bg);color:#0f172a}
+    .container{max-width:1000px;margin:30px auto;padding:18px}
+    .nav{display:flex;justify-content:flex-end;gap:10px;margin-bottom:14px}.nav a{color:var(--accent);text-decoration:none;font-size:13px;font-weight:600;padding:8px 12px;border:1px solid var(--border);border-radius:6px;background:#fff}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:0 1px 3px rgba(16,24,40,.04)}
+    h1{margin:0 0 14px;font-size:21px;color:#0f172a}
+    table{width:100%;border-collapse:collapse;font-size:14px}thead th{text-align:left;padding:12px 10px;color:var(--muted);font-weight:600;border-bottom:1px solid var(--border)}tbody td{padding:12px 10px;border-bottom:1px solid var(--bg);vertical-align:middle}tbody tr:last-child td{border-bottom:0}
+    .col-id{width:48px;color:var(--muted)}.col-actions{width:160px;text-align:right;white-space:nowrap}
+    .btn{display:inline-block;padding:7px 12px;border-radius:6px;border:1px solid transparent;font-size:13px;cursor:pointer;text-decoration:none}.btn-edit{background:transparent;color:var(--accent);font-weight:600}.btn-delete{background:transparent;color:var(--danger);font-weight:600;border:none}.btn-add{background:var(--accent);color:#fff;font-weight:600}
+    .inline-form{display:inline;margin:0}.footer-bar{margin-top:16px;display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid var(--border)}tbody tr:hover td{background:rgba(37,99,235,.02)}
+    @media(max-width:700px){.container{margin:12px auto;padding:10px}.card{overflow-x:auto}.footer-bar{gap:12px;align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav"><a href="index.php?modul=kandidat">Data Kandidat</a><a href="index.php?modul=lowongan">Data Lowongan</a></div>
+    <div class="card">
+      <h1>Daftar Kandidat Karyawan</h1>
+      <div style="overflow:auto;">
+        <table>
+          <thead><tr><th class="col-id">No</th><th>Nama</th><th>Posisi Dilamar</th><th>Domisili</th><th>Skor Tes</th><th>Pengalaman</th><th class="col-actions">Aksi</th></tr></thead>
+          <tbody>{{TABLE_ROWS}}</tbody>
+        </table>
+      </div>
+      <div class="footer-bar">
+        <div style="color:var(--muted);font-size:13px">Total Kandidat: <strong style="color:#0f172a">{{TOTAL_DATA}}</strong></div>
+        <a href="index.php?modul=kandidat&amp;aksi=form" class="btn btn-add">+ Tambah Kandidat</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
