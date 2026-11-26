@@ -122,4 +122,4 @@ Folder ini berisi file HTML yang digunakan oleh View.
 
 ## Demo
 
-Rekaman demonstrasi program yang menampilkan proses CRUD Kandidat dan Lowongan tersedia di folder `dokumentasi/` dengan nama `Demo.mp4`.
+https://github.com/user-attachments/assets/b71dc515-c0de-4f8c-80bf-4c7aa7bc9f03
